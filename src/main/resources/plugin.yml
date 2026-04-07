@@ -1,0 +1,18 @@
+name: dKeyShop
+version: 1.0
+main: de.dami22.dKeyShop.DKeyShop
+api-version: 1.21
+authors: [YourName]
+softdepend: [Vault]
+commands:
+  keyshop:
+    description: Opens the KeyShop GUI or reloads the config.
+    usage: /keyshop [reload]
+    permission: dkeyshop.use
+permissions:
+  dkeyshop.use:
+    description: Allows access to the keyshop and reload.
+    default: true
+  dkeyshop.admin:
+    description: Allows reloading the config.
+    default: op

@@ -1,0 +1,65 @@
+#  _____          _____ _______ _    _ _____ _____ ____   _____
+# |  __ \        / ____|__   __| |  | |  __ \_   _/ __ \ / ____|
+# | |  | |______| (___    | |  | |  | | |  | || || |  | | (___
+# | |  | |______|\___ \   | |  | |  | | |  | || || |  | |\___ \
+# | |__| |      ____) |  | |  | |__| | |__| |_| || |__| |____) |
+# |_____/      |_____/   |_|   \____/|_____/_____\____/|_____/
+
+gui_title: "&8ᴋᴇʏꜱʜᴏᴘ"
+
+gui_size: 27
+
+messages:
+  error_color: "&x&F&F&0&0&0&0"
+  success_color: "&x&1&8&F&F&0&0"
+  purchase_success: "%success_color%Du hast erfolgreich einen &e%key_name% &afür &e%price% &agekauft!"
+  no_money: "%error_color%Du hast nicht genug Geld, um diesen Key zu kaufen! Benötigt: &e%price% &c(Du hast: &e%balance%&c)"
+
+sounds:
+  success_sound: ENTITY_EXPERIENCE_ORB_PICKUP
+  success_volume: 1.0
+  success_pitch: 1.5
+  error_sound: BLOCK_NOTE_BLOCK_DIDGERIDOO
+  error_volume: 1.0
+  error_pitch: 0.5
+
+
+keys:
+  key_1:
+    slot: 11
+    item:
+      material: LIME_CANDLE
+      name: "&x&5&5&F&F&4&3&lRARE KEY"
+      lore:
+        - ""
+        - "&fPreis: &a$50k"
+        - "&7Klicke zum Kaufen!"
+
+    price: 50000.0
+    command: "crates givekey %player% 1 1"
+
+  key_2:
+    slot: 13
+    item:
+      material: LIGHT_GRAY_CANDLE
+      name: "&x&9&9&9&9&9&9&lSPAWNER KEY"
+      lore:
+        - ""
+        - "&fPreis: &a$250k"
+        - "&7Klicke zum Kaufen!"
+
+    price: 250000.0
+    command: "crates givekey %player% 1 1"
+
+  key_3:
+    slot: 15
+    item:
+      material: MAGENTA_CANDLE
+      name: "&x&F&F&4&1&E&3&lCRYSTAL KEY"
+      lore:
+        - ""
+        - "&fPreis: &a$1m"
+        - "&7Klicke zum Kaufen!"
+
+    price: 1000000.0
+    command: "crates givekey %player% 1 1"
